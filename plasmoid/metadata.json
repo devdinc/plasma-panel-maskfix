@@ -1,0 +1,11 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "panel.maskfix",
+        "Name": "Panel Mask Fix",
+        "Icon": "input-mouse",
+        "Version": "1.0",
+        "License": "MIT",
+        "X-Plasma-API-Minimum-Version": "6.0"
+    }
+}
